@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DENKI RAMEN is Osaka after dark: neon broth, loud noodles, late-night bookings and signature bowls.">
+  <title>DENKI RAMEN — Osaka After Dark</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <button class="menu-trigger" aria-expanded="false" aria-controls="site-menu">
+    <span>MENU</span>
+    <strong>BOOK / FIND / BOWLS</strong>
+  </button>
+
+  <nav class="site-menu" id="site-menu" aria-hidden="true">
+    <button class="menu-close" aria-label="Close menu">×</button>
+    <a href="#top">Start</a>
+    <a href="#menu">Bowls</a>
+    <a href="#story">Story</a>
+    <a href="#contact">Contact</a>
+    <a href="#booking">Book a seat</a>
+  </nav>
+
+  <main>
+    <section class="hero poster" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">DOTONBORI SIDE STREET / OSAKA / OPEN LATE</p>
+        <h1>NEON<br>RAMEN<br>RIOT</h1>
+        <p class="intro">Electric bowls, asphalt attitude, and a counter made for last-train misses. DENKI RAMEN serves Osaka nights with feral broth, charred toppings, and booking slots that fill fast.</p>
+      </div>
+
+      <aside class="book-panel" id="booking">
+        <div class="status-strip">
+          <span>LIVE STATUS</span>
+          <strong id="status">Checking Osaka time…</strong>
+        </div>
+        <div class="time-strip">
+          <span>LOCAL CLOCK</span>
+          <strong id="clock">--:--</strong>
+        </div>
+        <h2>BOOK A COUNTER</h2>
+        <p>18 seats. Loud room. Walk-ins welcome if the queue gods are kind.</p>
+        <div class="book-actions">
+          <a class="btn acid" href="#contact">Reserve now</a>
+          <a class="btn ghost" href="tel:+81600000000">Call Osaka</a>
+        </div>
+        <ul class="micro-list">
+          <li>Tue–Sun / 18:00–02:00</li>
+          <li>Last broth drop / 01:30</li>
+          <li>2-14 Sennichimae, Chuo-ku</li>
+        </ul>
+      </aside>
+
+      <div class="quick-board">
+        <a href="#tokyo-drift" class="quick-item">
+          <span>01</span>
+          <strong>Tokyo Drift Tonkotsu</strong>
+          <em>smoked pork / black garlic</em>
+        </a>
+        <a href="#acid-miso" class="quick-item">
+          <span>02</span>
+          <strong>Acid Miso Burn</strong>
+          <em>miso / chilli oil / lime</em>
+        </a>
+        <a href="#shio-static" class="quick-item">
+          <span>03</span>
+          <strong>Shio Static</strong>
+          <em>clear broth / yuzu / chicken</em>
+        </a>
+      </div>
+    </section>
+
+    <section class="offerings" id="menu">
+      <div class="section-tag">TONIGHT'S BOARD</div>
+      <div class="menu-head">
+        <h2>Signature bowls first. Everything else follows.</h2>
+        <p>No filler menu. Just three house signatures, late-night sides, hard fizz, and enough edge to wake the whole block.</p>
+      </div>
+
+      <article class="menu-item hot" id="tokyo-drift">
+        <div class="item-no">01</div>
+        <div class="item-main">
+          <h3>Tokyo Drift Tonkotsu</h3>
+          <p>18-hour pork bone broth, black garlic slick, blistered chashu, pickled mustard greens, thick-cut noodles.</p>
+          <ul>
+            <li>rich / smoky / midnight</li>
+            <li>best with: yuzu highball</li>
+          </ul>
+        </div>
+        <div class="item-meta">
+          <strong>¥1,480</strong>
+          <span>house signature</span>
+        </div>
+      </article>
+
+      <article class="menu-item acid" id="acid-miso">
+        <div class="item-no">02</div>
+        <div class="item-main">
+          <h3>Acid Miso Burn</h3>
+          <p>Red miso broth whipped with sesame, fermented chilli, charred corn, ajitama, lime ash and crushed peanuts.</p>
+          <ul>
+            <li>spicy / nutty / electric</li>
+            <li>best with: plum soda</li>
+          </ul>
+        </div>
+        <div class="item-meta">
+          <strong>¥1,360</strong>
+          <span>crowd favorite</span>
+        </div>
+      </article>
+
+      <article class="menu-item cool" id="shio-static">
+        <div class="item-no">03</div>
+        <div class="item-main">
+          <h3>Shio Static</h3>
+          <p>Clear chicken shio broth, yuzu peel, confit tomato, crispy skin shards, negi rain and thin straight noodles.</p>
+          <ul>
+            <li>bright / salty / clean</li>
+            <li>best with: sake tonic</li>
+          </ul>
+        </div>
+        <div class="item-meta">
+          <strong>¥1,290</strong>
+          <span>late-night reset</span>
+        </div>
+      </article>
+
+      <div class="extras">
+        <div class="extra-label">SIDES + DRINKS</div>
+        <div class="extra-track">
+          <span>karaage + kewpie heat ¥680</span>
+          <span>goma cucumbers ¥420</span>
+          <span>charred edamame ¥480</span>
+          <span>matcha whisky highball ¥790</span>
+          <span>uzu soda ¥540</span>
+          <span>extra noodles ¥220</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="section-tag">STORY</div>
+      <div class="story-grid">
+        <div class="story-poster big">
+          <p class="eyebrow">WHY IT HITS</p>
+          <h2>Built like a gig flyer.<br>Cooked like obsession.</h2>
+        </div>
+        <div class="story-poster">
+          <h3>From alley light to broth lab</h3>
+          <p>DENKI RAMEN was born from Osaka club nights, konbini runs and the simple idea that a ramen bar should feel like the city at 00:47: fast, hot, bright and a little reckless.</p>
+        </div>
+        <div class="story-poster accent">
+          <h3>No passive dining</h3>
+          <p>Open kitchen flames, concrete walls, neon marks and a counter soundtrack that leans more warehouse than whisper.</p>
+        </div>
+        <div class="story-poster">
+          <h3>Small menu. Hard focus.</h3>
+          <p>We obsess over broth depth, noodle snap and toppings with texture contrast. Three bowls, zero dead weight.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-card details">
+        <div class="section-tag">FIND US</div>
+        <h2>Counter seats in the glow.</h2>
+        <p>2-14 Sennichimae, Chuo-ku, Osaka<br>5 min from Namba Station<br><a href="https://maps.google.com/?q=2-14+Sennichimae+Chuo-ku+Osaka" target="_blank" rel="noreferrer">Open map ↗</a></p>
+        <div class="hours">
+          <div><span>Tue–Thu</span><strong>18:00–00:00</strong></div>
+          <div><span>Fri–Sun</span><strong>18:00–02:00</strong></div>
+          <div><span>Monday</span><strong>Closed</strong></div>
+        </div>
+        <p class="social">@denkiramen.osaka</p>
+      </div>
+
+      <form class="contact-card booking-form" id="booking-form">
+        <div class="section-tag">ONLINE BOOKING</div>
+        <h2>Send a reservation request.</h2>
+        <div class="field-grid">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" required>
+          </label>
+          <label>
+            <span>Party</span>
+            <select name="party">
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5+</option>
+            </select>
+          </label>
+          <label>
+            <span>Date</span>
+            <input type="date" name="date" required>
+          </label>
+          <label>
+            <span>Time</span>
+            <input type="time" name="time" required>
+          </label>
+        </div>
+        <label>
+          <span>Notes</span>
+          <textarea name="notes" rows="4" placeholder="Allergies, late arrival, birthday, loud table request…"></textarea>
+        </label>
+        <button class="btn acid submit" type="submit">Compose booking email</button>
+        <p class="form-note">No app. No account. This opens your mail with the details filled in.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>DENKI RAMEN / OSAKA AFTER DARK / WALK-INS WELCOME</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
